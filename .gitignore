@@ -1,0 +1,20 @@
+# OS & Office temp/lock files
+*.laccdb
+*.ldb
+~$*
+Thumbs.db
+.DS_Store
+
+# Secrets & local credentials
+.env
+*.key
+*.pem
+client_secret*.json
+
+# Raw video / heavy binary dumps
+*.mp4
+*.mkv
+*.mov
+*.zip
+__pycache__/
+*.pyc
