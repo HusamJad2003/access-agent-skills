@@ -9,15 +9,24 @@
 
 ---
 
-## Connected Office Skills Ecosystem
+## Connected Office Skills Ecosystem (12 Standalone Repos)
 
-| Standalone Repo | Skills | Role in Combined Stack |
-| :--- | :-: | :--- |
-| **[`excel-agent-skills`](https://github.com/HusamJad2003/excel-agent-skills)** | **`28`** | Analytics, Accounting/GL, Company UI, Dashboards, Power Query, DAX, Alerts & Google Sheets (`Code.gs`) |
-| **[`powerpoint-agent-skills`](https://github.com/HusamJad2003/powerpoint-agent-skills)** | **`27`** | Boardroom decks, Morph/3D, SCQA consulting, VBA micro-interactions & Excel-linked charts |
-| **`access-agent-skills`** *(this repo)* | **`12`** | Operational DB (`.accdb`/`.accde`, 3NF, ACE SQL, FE/BE split), SharePoint Lists (`5K LVT`), SQL upsize & Excel/PPT bridges |
+| # | Standalone Repo | Microsoft + Google Pair | Skills | Status | Role in Combined Stack |
+| :-: | :--- | :--- | :-: | :--- | :--- |
+| 1 | **[`excel-agent-skills`](https://github.com/HusamJad2003/excel-agent-skills)** | **Excel + Google Sheets (`Code.gs`)** | **`28`** | Verified (`v1.6.0`) | Analytics, Accounting/GL, Company UI, Dashboards, Power Query, DAX, Alerts & Google Sheets (`Code.gs`) |
+| 2 | **[`powerpoint-agent-skills`](https://github.com/HusamJad2003/powerpoint-agent-skills)** | **PowerPoint + Google Slides** | **`27`** | Verified | Boardroom decks, Morph/3D, SCQA consulting, VBA micro-interactions & Excel-linked charts |
+| 3 | **`access-agent-skills`** *(this repo)* | **Access + SharePoint** | **`12`** | Verified (`v1.0.0`) | Operational DB (`.accdb`/`.accde`, 3NF, ACE SQL, FE/BE split), SharePoint Lists (`5K LVT`), SQL upsize & Excel/PPT bridges |
+| 4 | **[`word-docs-agent-skills`](https://github.com/HusamJad2003/word-docs-agent-skills)** | **Word + Google Docs** | **`3`** | `v1.0.0` Experimental | Long-form documents, styles, mail merge, RTL reports & Google Docs workflows |
+| 5 | **[`outlook-gmail-agent-skills`](https://github.com/HusamJad2003/outlook-gmail-agent-skills)** | **Outlook + Gmail / Calendar** | **`3`** | `v1.0.0` Experimental | Email triage, drafts, scheduling, calendar automation & dual-platform inbox workflows |
+| 6 | **[`teams-meet-chat-agent-skills`](https://github.com/HusamJad2003/teams-meet-chat-agent-skills)** | **Teams + Google Meet / Chat** | **`3`** | `v1.0.0` Experimental | Channels, meetings, transcripts, chat bots & collaboration governance |
+| 7 | **[`onenote-keep-agent-skills`](https://github.com/HusamJad2003/onenote-keep-agent-skills)** | **OneNote + Keep / NotebookLM** | **`3`** | `v1.0.0` Experimental | Knowledge bases, quick capture, meeting notes & NotebookLM synthesis |
+| 8 | **[`powerbi-looker-agent-skills`](https://github.com/HusamJad2003/powerbi-looker-agent-skills)** | **Power BI + Looker Studio** | **`3`** | `v1.0.0` Experimental | Star schemas, DAX/Power Query BI dashboards & Looker Studio reporting |
+| 9 | **[`project-planner-agent-skills`](https://github.com/HusamJad2003/project-planner-agent-skills)** | **MS Project / Planner + Sheets Gantt** | **`3`** | `v1.0.0` Experimental | Schedules, WBS, Planner boards, Project Online EOL migration & Sheets Gantt |
+| 10 | **[`visio-diagrams-agent-skills`](https://github.com/HusamJad2003/visio-diagrams-agent-skills)** | **Visio + draw.io / Drawings / Mermaid** | **`3`** | `v1.0.0` Experimental | Flowcharts, BPMN, org/network diagrams & code-driven Mermaid/draw.io visuals |
+| 11 | **[`publisher-design-agent-skills`](https://github.com/HusamJad2003/publisher-design-agent-skills)** | **Publisher EOL → Word/PPT + Slides/Canva** | **`3`** | `v1.0.0` Experimental | Print/layout migration off Publisher EOL into Word/PPT, Google Slides & Canva |
+| 12 | **[`megastat-stats-agent-skills`](https://github.com/HusamJad2003/megastat-stats-agent-skills)** | **MegaStat + ToolPak + Sheets/Python Stats** | **`3`** | `v1.0.0` Experimental | Statistical testing, regression, ANOVA, ToolPak & Sheets/Python parity |
 
-See [`docs/guides/OFFICE_ECOSYSTEM_INDEX.md`](docs/guides/OFFICE_ECOSYSTEM_INDEX.md) for the end-to-end architecture.
+See [`docs/guides/OFFICE_ECOSYSTEM_INDEX.md`](docs/guides/OFFICE_ECOSYSTEM_INDEX.md) for the full 12-repo index and cross-app links.
 
 ---
 
