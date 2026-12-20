@@ -1,10 +1,11 @@
-# Access & SharePoint Agent Skills (`v1.0`) — 12 Standalone AI Skills + Cross-Office Bridges
+# Access & SharePoint Agent Skills (`v1.1.0`) — 12 Standalone AI Skills + Cross-Office Bridges
 
-**A standalone, pure-English library of `12` Microsoft Access, SharePoint & Cross-Office Database Integration AI skills (`1` Orchestrator + `11` Specialists across 4 domains)** — distilled from **`601` verified YouTube videos (`459` EN / `142` AR · `228.2` hrs · `46,084,751` views · `1,659` chapters)**, official Microsoft Access (`2 GB / 255 fields / FE-BE split`) & SharePoint (`5,000 LVT / 30M items`) specifications, **`3` pure-ASCII VBA `.bas` template modules**, and **live integration bridges to Excel & PowerPoint**.
+**A standalone, pure-English library of `12` Microsoft Access, SharePoint & Cross-Office Database Integration AI skills (`1` Orchestrator + `11` Specialists across 4 domains)** — distilled from **`601` verified YouTube videos (`459` EN / `142` AR · `228.2` hrs · `46,084,751` views · `1,659` chapters)**, official Microsoft Access (`2 GB / 255 fields / FE-BE split`) & SharePoint (`5,000 LVT / 30M items`) specifications, **`106.4 KB` of deep `references/*.md` engineering playbooks** (`3.58×` `v1.0.0` depth), **`4` pure-ASCII VBA `.bas` template modules (`25.1 KB`)**, and **live integration bridges to Excel, SharePoint OData & PowerPoint**.
 
 [![12 Skills](https://img.shields.io/badge/Access%20Skills-12%20(1%20Hub%20%2B%2011)-A4373A?style=flat-square)](#12-skills-directory)
+[![Version](https://img.shields.io/badge/Release-v1.1.0-0F766E?style=flat-square)](#reusable-vba-modules-templatesvba_modules)
 [![Videos](https://img.shields.io/badge/Distilled%20From-601%20Videos%20(EN%2BAR)-2563EB?style=flat-square)](docs/research/access-sharepoint-youtube-analysis.md)
-[![Startup Tokens](https://img.shields.io/badge/Startup-714%20tok%20%7C%20-Lean%3A%2061-16A34A?style=flat-square)](docs/guides/TOKEN_BUDGET_AND_BENCHMARKS.md)
+[![Startup Tokens](https://img.shields.io/badge/Startup-709%20tok%20%7C%20-Lean%3A%2061-16A34A?style=flat-square)](docs/guides/TOKEN_BUDGET_AND_BENCHMARKS.md)
 [![MIT License](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)](LICENSE)
 
 ---
@@ -15,7 +16,7 @@
 | :-: | :--- | :--- | :-: | :--- | :--- |
 | 1 | **[`excel-agent-skills`](https://github.com/HusamJad2003/excel-agent-skills)** | **Excel + Google Sheets (`Code.gs`)** | **`28`** | Verified (`v1.6.0`) | Analytics, Accounting/GL, Company UI, Dashboards, Power Query, DAX, Alerts & Google Sheets (`Code.gs`) |
 | 2 | **[`powerpoint-agent-skills`](https://github.com/HusamJad2003/powerpoint-agent-skills)** | **PowerPoint + Google Slides** | **`27`** | Verified | Boardroom decks, Morph/3D, SCQA consulting, VBA micro-interactions & Excel-linked charts |
-| 3 | **`access-agent-skills`** *(this repo)* | **Access + SharePoint** | **`12`** | Verified (`v1.0.0`) | Operational DB (`.accdb`/`.accde`, 3NF, ACE SQL, FE/BE split), SharePoint Lists (`5K LVT`), SQL upsize & Excel/PPT bridges |
+| 3 | **`access-agent-skills`** *(this repo)* | **Access + SharePoint** | **`12`** | Verified (`v1.1.0`) | Operational DB (`.accdb`/`.accde`, 3NF, ACE SQL, FE/BE split), SharePoint Lists (`5K LVT` + OData), SQL upsize & Excel/PPT bridges |
 | 4 | **[`word-docs-agent-skills`](https://github.com/HusamJad2003/word-docs-agent-skills)** | **Word + Google Docs** | **`3`** | `v1.0.0` Experimental | Long-form documents, styles, mail merge, RTL reports & Google Docs workflows |
 | 5 | **[`outlook-gmail-agent-skills`](https://github.com/HusamJad2003/outlook-gmail-agent-skills)** | **Outlook + Gmail / Calendar** | **`3`** | `v1.0.0` Experimental | Email triage, drafts, scheduling, calendar automation & dual-platform inbox workflows |
 | 6 | **[`teams-meet-chat-agent-skills`](https://github.com/HusamJad2003/teams-meet-chat-agent-skills)** | **Teams + Google Meet / Chat** | **`3`** | `v1.0.0` Experimental | Channels, meetings, transcripts, chat bots & collaboration governance |
@@ -47,14 +48,15 @@ See [`docs/guides/OFFICE_ECOSYSTEM_INDEX.md`](docs/guides/OFFICE_ECOSYSTEM_INDEX
 | 11 | `D4` | [`access-excel-sharepoint-and-power-bi-bridge`](skills/access-excel-sharepoint-and-power-bi-bridge/SKILL.md) | Bridge Microsoft Access, SharePoint Lists, Excel, Power Query, Power Automate, and Power BI cleanly — solving the 5,000-item LVT, OData filtering, pagination & sync caps. |
 | 12 | `D4` | [`access-powerpoint-reporting-and-sql-migration`](skills/access-powerpoint-reporting-and-sql-migration/SKILL.md) | Automate Access-to-PowerPoint board decks ({{TOKEN}} replacement & linked Excel charts w/ powerpoint-agent-skills) and migrate/upsize Access BE to SQL Server, Azure SQL, or Dataverse. |
 
-## Reusable VBA Modules (`templates/vba_modules/`)
-- [`modAccessErrorAndSpeed.bas`](templates/vba_modules/modAccessErrorAndSpeed.bas) — `LogAccessError`, transactional `RunParamActionQuery`, off-line `BackupBackendSafe` (`CompactDatabase`), `SqlTextSafe`.
+## Reusable VBA Modules (`templates/vba_modules/` — Pure ASCII, `non_ascii=0`)
+- [`modAccessErrorAndSpeed.bas`](templates/vba_modules/modAccessErrorAndSpeed.bas) — `LogAccessError`, transactional `RunParamActionQuery`, offline `BackupBackendSafe` (`CompactDatabase`), `SqlTextSafe`.
 - [`modExcelSharePointBridge.bas`](templates/vba_modules/modExcelSharePointBridge.bas) — `ExportQueryToExcelPro` (formatted `.xlsx`, zero orphan Excel), `RelinkBackendUNC`, anti-EuSpRIG `ImportExcelStagingWithCountCheck` (`.xls` banned!).
 - [`modPowerPointExportBridge.bas`](templates/vba_modules/modPowerPointExportBridge.bas) — `PushKpiToPowerPointTemplate` (`{{TOKEN}}` slide updates + executive PDF export).
+- [`modSharePointOData.bas`](templates/vba_modules/modSharePointOData.bas) — **NEW `v1.1.0`:** `RelinkSharePointListSafe` (rollback-safe `WSS;` relink), `AuditTableRowCount` / `AuditAllLinkedTables` (`5,000` LVT check), `WriteAuditLogEntry` (`sys_AuditLog`), `BuildODataListUrl`, `UrlEncodeUtf8` (Arabic filter safe), and `SharePointODataGet` (reads bearer token strictly from `Environ$()`!).
 
-## Mandatory English & Arabic RTL Guide PDFs
-- **[`docs/Access_Agent_Skills_Complete_Guide_EN.pdf`](docs/Access_Agent_Skills_Complete_Guide_EN.pdf)** — Illustrated English manual (copied automatically by `scripts/install-skills.ps1`).
-- **[`docs/Access_Skills_Guide_AR.pdf`](docs/Access_Skills_Guide_AR.pdf)** — Native Arabic RTL companion manual.
+## Mandatory English & Arabic RTL Guide PDFs (`v1.1.0`)
+- **[`docs/Access_Agent_Skills_Complete_Guide_EN.pdf`](docs/Access_Agent_Skills_Complete_Guide_EN.pdf)** — Illustrated `6`-page English manual (copied automatically by `scripts/install-skills.ps1`).
+- **[`docs/Access_Skills_Guide_AR.pdf`](docs/Access_Skills_Guide_AR.pdf)** — Native Arabic RTL `4`-page companion manual.
 
 ## One-Command Install (`-Lean` Recommended)
 ```powershell
