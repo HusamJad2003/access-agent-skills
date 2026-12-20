@@ -1,6 +1,6 @@
 ---
 name: access-relational-schema-and-normalization
-description: Design normalized 1NF-3NF Microsoft Access schemas: AutoNumber PK/FK, Referential Integrity, indexes, field types, naming prefixes, and 255-column/2 GB limit guards.
+description: "Design normalized 1NF-3NF Microsoft Access schemas: AutoNumber PK/FK, Referential Integrity, indexes, field types, naming prefixes, and 255-column/2 GB limit guards."
 ---
 
 # access-relational-schema-and-normalization

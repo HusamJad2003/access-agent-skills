@@ -1,6 +1,6 @@
 ---
 name: access-queries-sql-and-parameters
-description: Write fast, safe Access ACE/Jet SQL queries: parameterized queries, JOINs, GROUP BY, Crosstab TRANSFORM/PIVOT, Action queries, Pass-Through SQL, and updatability fixes.
+description: "Write fast, safe Access ACE/Jet SQL queries: parameterized queries, JOINs, GROUP BY, Crosstab TRANSFORM/PIVOT, Action queries, Pass-Through SQL, and updatability fixes."
 ---
 
 # access-queries-sql-and-parameters

@@ -1,6 +1,6 @@
 ---
 name: access-reports-invoices-and-print-pdf
-description: Design pixel-sharp Access reports: grouped statements, Running Sum balances, invoices, 80mm thermal POS receipts, CanGrow/CanShrink rules, and silent PDF export.
+description: "Design pixel-sharp Access reports: grouped statements, Running Sum balances, invoices, 80mm thermal POS receipts, CanGrow/CanShrink rules, and silent PDF export."
 ---
 
 # access-reports-invoices-and-print-pdf

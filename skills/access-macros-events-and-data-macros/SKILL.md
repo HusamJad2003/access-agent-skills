@@ -1,6 +1,6 @@
 ---
 name: access-macros-events-and-data-macros
-description: Use Access Macros cleanly: embedded event macros, AutoExec startup, AutoKeys shortcuts, Table Data Macros (triggers), Trusted Locations, and Macro-to-VBA conversion.
+description: "Use Access Macros cleanly: embedded event macros, AutoExec startup, AutoKeys shortcuts, Table Data Macros (triggers), Trusted Locations, and Macro-to-VBA conversion."
 ---
 
 # access-macros-events-and-data-macros

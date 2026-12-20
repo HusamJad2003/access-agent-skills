@@ -1,6 +1,6 @@
 ---
 name: access-arabic-rtl-and-theme-design
-description: Engineer native Arabic RTL & bilingual Microsoft Access UIs: Form/Report Orientation, Segoe UI typography, 60-30-10 palettes, WCAG AA contrast, BiDi-safe IDs/dates, and ChrW$.
+description: "Engineer native Arabic RTL & bilingual Microsoft Access UIs: Form/Report Orientation, Segoe UI typography, 60-30-10 palettes, WCAG AA contrast, BiDi-safe IDs/dates, and ChrW$."
 ---
 
 # access-arabic-rtl-and-theme-design

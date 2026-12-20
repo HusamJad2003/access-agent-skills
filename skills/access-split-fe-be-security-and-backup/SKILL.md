@@ -1,6 +1,6 @@
 ---
 name: access-split-fe-be-security-and-backup
-description: Deploy multi-user Access safely: Split FE/BE over wired LAN UNC paths, local FE per user, .ACCDE compilation, auto-updater, offline CompactDatabase backups & RBAC.
+description: "Deploy multi-user Access safely: Split FE/BE over wired LAN UNC paths, local FE per user, .ACCDE compilation, auto-updater, offline CompactDatabase backups & RBAC."
 ---
 
 # access-split-fe-be-security-and-backup
